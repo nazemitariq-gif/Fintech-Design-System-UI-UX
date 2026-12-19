@@ -50,10 +50,10 @@ BS Computer Science Student | UI/UX Design Enthusiast
 ## 📸 Design System Screenshots
 
 ### 1.Design System Foundations
-![Foundations](01%20-%20Foundations.png)
+![Design System Foundations](01%20-%20Foundations.png)
 
 ### 2. Design System Components
-![Components](02%20-%20Components.png)
+![Design System Components](02%20-%20Components.png)
 
 ### 3.Design System Preview
-![Preview](03%20-%20Preview.png)
+![Design System Preview](03%20-%20Preview.png)
