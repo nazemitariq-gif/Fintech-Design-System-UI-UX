@@ -46,3 +46,14 @@ A reusable UI design system created in Figma for the Fintech Mobile Wallet App. 
 Tariq Ahmad Nazimi
 
 BS Computer Science Student | UI/UX Design Enthusiast
+
+## 📸 Design System Screenshots
+
+### 1. Foundations
+![Foundations](01%20-%20Foundations.png)
+
+### 2. Components
+![Components](02%20-%20Components.png)
+
+### 3. Preview
+![Preview](03%20-%20Preview.png)
